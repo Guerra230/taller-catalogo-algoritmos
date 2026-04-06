@@ -1,0 +1,129 @@
+const productos = [
+  {
+    "id": 1,
+    "nombre": "Auriculares Bluetooth",
+    "descripcion": "Auriculares inalámbricos con cancelación de ruido.",
+    "precio": 75.99,
+    "imagen": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw8PDQ8QDw0QDQ0NEA0QEBAODQ8QDg8QFREWFhYSExUYHSggGBolGxUVITEhJSkrLi4vFx8zODMtNygtLisBCgoKDQ0OFQ8PFy0ZFSUrNzMtKy0rNy0tKzctNystMS4rKzMrKy0rKys3Kys3Kyw3MCs0KysrKy0rKzc3KysrK//AABEIAOEA4QMBIgACEQEDEQH/xAAbAAEAAgMBAQAAAAAAAAAAAAAAAgQBAwUGB//EADgQAAIBAgMDCAgGAwEAAAAAAAABAgMRBCExEkFRBRQiMmFxodEGE1KBgpGxwTNCU5Ph8AcjYhX/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAZEQEBAQADAAAAAAAAAAAAAAAAEQECITH/2gAMAwEAAhEDEQA/APuIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMSkkszRKu92X1AsAoVq2yrynZdrfgihU5Vj+WDl32XmWDvA4VLlaL1Uod2aL1OptK8Z7S4piC+CnnxfzGftP5iC4CnnxfzGfF/MQXAUZSsruVkt7dkUa3KsFktqfgvHyEHcB5+HK8d9NpdjT8i/h8Qpq8J37M013oQdEFaNZrXM3wmnoQSAAAAAAAAAAAAAAAADBrrPLvA0zld9hrq1FCLb0Xj2GxHJ5SrbUrLqx8XxNIpYvEOcrv3LckVJTJ1WV9oDYplnDYiUHeLs/B95QbNlKYHpsJi1UXCS1X3RZPNU56NOzWjWp2MDi9tWfXXya4gXTTicTGmrvNvRb2QxeJVOPGT0X3ZxatVybcndsCWLxUpvpPLcloio5mKszTcDepljD1XGScXZopbRupMD0+GrqcbrXeuDNsXZ3RxsBW2JX3PJ9x2gLMXdXMmrDvVG0yoAAAAAAAAAAAAAGrEaL3/Q2kKqvF9mYFWtK0W1wyOPWgdeSvFr5FKpTuaRyXRlN7MYuUnuRU9JfV8n4X11eTnUm9ilRpyS252v0pbklm7L6o9Rh9mCy36veziemHozS5SdCU69SjLDqolsxjKLU3G+T0fRWfg8iDzvoThsbyhJ16lSFHBwlsuMaV3VktYQbd0s85XfBXzt7LE8gR1pTz9menuaNnJmHp4XD0sPRTVKjHZjd9J73KT3tttvtbLPrgPPyoyhLZlFxktzLOBdqke869WEasdmS7pb4s50aDhUSe5rPc1xKI8pO8+5JFLYbaSTbeiSu2dDEU3KpZK7drfIv4ejGkss5vrS+y4IChhuQb51Z7P8AzCzfveh53045NxeEg8ThqqnhYbPrKTpJzprTb2tZRu89La6Xt7J1iNWcZwlCaU6dSMoTi9JRkrNPsaZB470OxNPlGlPZfqcXQ2fWU226covScHqk2nk7296OrLCzpy2ZxcX4Pue80ei3odQ5PxUsRTxFWo3TnSjCagkoylF9JrrNbK4fS3pa8ozVpK6+nagOVRidjCO8F2ZFKFK3aXaStHtZRYw+r/u83mrDrK/H6G0yoAAAAAAAAAAAAAAACliFsP8A5ej9l8CpXnn5HVqpbLurqzyZxajXuKjDmQlXMqrHgaa0E80yjbGqRxdWoqNV0oqdaNOo6cXpKootxi+92Rogmb4MDxH+OP8AIVTG4mWCxcFzhQqThUjHYbcGtunUh+WSu3lbRqytn9AxVZRabi27PS2XzfaUKXJmGWJlilh6SxU4bEqyhFVZRyyct+i+Ro5cq29X06kOv+HG99NcmQdTD11KfVkmk83s/ZnkP8menX/lqlSpQjLE4iM5qdTOFKnFpbVvzSbeS0ybd9H1uRa16r/2VZdB5VI2XWWmSzLuO5Mw1erSq1sPSq1cO26U6lOMpU27ZxvpomBX9GcZXrYDDVcTHYxFWmpTTjsPNvZbjubjstrdcvyqmJyK87lFhVzYplajDize6sVu8QN1KWZcpdN2Wi6z7OCOfTktx2MKlsKyt5kG5AAigAAAAAAAAAAAAAV8TNpxs7X2vsWCrjOtD4vsBKLbyeaZqr4WnbqLxNlLVEsRoio58sLT9heJB4aHs+LLEmQKIQw1LfG3vl5k+b0v7tGABL1NL+7RGeFoy6yTtx2gYnKybtexDdnZDB0Iu6ik/iJ+ppf3aNdKe1FO1r7mSGJx3OWZueM+opf3aIyw1Lhd98jIKrWsNT9nxZJYWn7C8SZKIG3D4Wn7C8Te+jkskRw5KtqQRoVG52butlvxRZKeH/E+F/VFwigAAAAAAAAAAAAAVcZ1od0/sWirjOtDun9gM0tUZxGiMUtUZxGiKipIgSkRKAAAAAAAAAAAEokSSAtYbeSrakcNvJViDXh/xPhf1RcKeG/E+F/VFwaoACAAAAAAAAAAABVxnWh3T+xaKuM60Pi+wGaWqM4jRGKWqM19DSKkiBskQAwAAAAAAAAAABKJglECzh95KrqYw+8zV1A14f8AE+F/VFwp4f8AE+F/VFwmqAAgAAAAAAAAAAAVsZ+R9rXh/BZNGMXQb9lqXy18LgRpvNEq2hqhI2yzRpFWSING2RACJixIARsLEgBGwsSAEbGTIAxYnEwSiBYoCoxT0ITkAwvXl2JeL/gtlbBLKUuLsu5fzcsmVAAAAAAAAAAAAAAw1fLczIA5sejJwe7TtW5m6MjZjMPtq8cpx04PsZQhX3PKSyaeqKizM1sbZhsoAxcXAyCNxcCQI3FwJAjczcCSJxNaZnbA3uRoqyeSXWlkjXUrpd/i2W8Fh2unPrPReyvMgs0obMUluViQBFAAAAAAAAAAAAAAAACvisJGprlJaSWq80WABxauFrU9F6yPGOvvj5XK7xey7STi+Ek0/E9EYauWjz6xkeJnna4naeFpvWnB98ImOZUf0af7cfIUcXna4jna4na5lR/Rp/tx8hzOl+jT/bj5Cji87XEc7XE7XM6X6NP9uPkOZUf0af7cfIUcbna4jnkeJ2eZUf0af7cfIysLSWlKC7oRFHDWNTdl0nwWbN9OhXqaQ2Fxnl4anajFLRWXYZFFTCYGNPNvbn7T3dy3FsAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/2Q==",
+    "reseñas": [
+      {
+        "usuario": "Ana Ruiz",
+        "texto": "¡Excelente calidad de sonido!",
+        "fecha": "2025-09-01"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Reloj Inteligente",
+    "descripcion": "Reloj con monitor de actividad física y notificaciones.",
+    "precio": 120.00,
+    "imagen": "data:image/jpeg;base64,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",
+    "reseñas": [
+      {
+        "usuario": "Carlos Pérez",
+        "texto": "Me encanta, super útil para el día a día.",
+        "fecha": "2025-09-02"
+      },
+      {
+        "usuario": "Sofía Gómez",
+        "texto": "Muy elegante y funcional.",
+        "fecha": "2025-09-03"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Webcam HD",
+    "descripcion": "Cámara web de alta definición para videollamadas.",
+    "precio": 45.50,
+    "imagen": "https://www.logitechstore.com.co/cdn/shop/files/D_759871-MCO74449181988_022024-B_1cf84b90-9619-442b-b448-b63f002ca02d.jpg?v=1749834973https://picsum.photos/200/200?random=3",
+    "reseñas": []
+  }
+  
+];
+
+
+const catalogo = document.getElementById("catalogo");
+
+
+productos.forEach(producto => {
+
+  const tarjeta = document.createElement("div");
+  tarjeta.classList.add("tarjeta");
+
+  
+  const img = document.createElement("img");
+  img.src = producto.imagen;
+
+ 
+  const nombre = document.createElement("h3");
+  nombre.textContent = producto.nombre;
+
+ 
+  const desc = document.createElement("p");
+  desc.textContent = producto.descripcion;
+
+ 
+  const precio = document.createElement("p");
+  precio.textContent = "Precio: $" + producto.precio.toLocaleString();
+
+  
+  const btnCarrito = document.createElement("button");
+  btnCarrito.textContent = "Agregar al carrito";
+
+  btnCarrito.addEventListener("click", () => {
+    btnCarrito.textContent = "Agregado ✅";
+    btnCarrito.disabled = true;
+  });
+
+ 
+  const btnReseñas = document.createElement("button");
+  btnReseñas.textContent = "Ver reseñas";
+
+  
+  const contenedorBotones = document.createElement("div");
+  contenedorBotones.classList.add("botones");
+
+  contenedorBotones.appendChild(btnCarrito);
+  contenedorBotones.appendChild(btnReseñas);
+
+  
+  const contenedorReseñas = document.createElement("div");
+  contenedorReseñas.classList.add("reseñas");
+
+  
+  if (producto.reseñas.length === 0) {
+    const p = document.createElement("p");
+    p.textContent = "No hay reseñas";
+    contenedorReseñas.appendChild(p);
+  } else {
+    producto.reseñas.forEach(r => {
+      const p = document.createElement("p");
+      p.textContent = `${r.usuario}: ${r.texto} (${r.fecha})`;
+      contenedorReseñas.appendChild(p);
+    });
+  }
+
+  
+  btnReseñas.addEventListener("click", () => {
+    if (contenedorReseñas.style.display === "none") {
+      contenedorReseñas.style.display = "block";
+      btnReseñas.textContent = "Ocultar reseñas";
+    } else {
+      contenedorReseñas.style.display = "none";
+      btnReseñas.textContent = "Ver reseñas";
+    }
+  });
+
+  
+  tarjeta.appendChild(img);
+  tarjeta.appendChild(nombre);
+  tarjeta.appendChild(desc);
+  tarjeta.appendChild(precio);
+  tarjeta.appendChild(contenedorBotones);
+  tarjeta.appendChild(contenedorReseñas);
+
+  
+  catalogo.appendChild(tarjeta);
+});
